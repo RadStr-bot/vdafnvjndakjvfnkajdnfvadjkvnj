@@ -1,0 +1,19 @@
+{
+  "iri": "d54a372a-b13d-479f-b8d8-2ce4c9a06b25/ba5af4f1-ab6a-427a-8c6f-c74256a51bad",
+  "projectIri": "2cbdc251-371d-4f69-881b-06a82fc40f61",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Czech Core Metadata Vocabulary"
+    },
+    "description": {},
+    "importedFromUrl": "https://techlib.github.io/CCMM-V/en/",
+    "documentBaseUrl": "https://techlib.github.io/CCMM-V/en/"
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

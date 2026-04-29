@@ -1,0 +1,21 @@
+{
+  "iri": "269ef730-dd16-4bef-acaf-58fb3d250259",
+  "projectIri": "e137750a-4d95-417a-8e32-b34d282e525f",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Access rights",
+      "cs": "Access rights"
+    },
+    "description": {
+      "en": "Data structure for Access rights. Access rights to the resource.",
+      "cs": "Datová struktura pro Access rights. Access rights to the resource."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

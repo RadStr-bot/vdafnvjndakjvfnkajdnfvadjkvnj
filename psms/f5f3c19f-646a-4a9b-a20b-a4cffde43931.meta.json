@@ -1,0 +1,21 @@
+{
+  "iri": "f5642222-ae65-4b72-8f09-414f74ba7b7e",
+  "projectIri": "f5f3c19f-646a-4a9b-a20b-a4cffde43931",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Data service",
+      "en": "Data service"
+    },
+    "description": {
+      "cs": "Datová struktura pro Data service. Umístění či přístupový bod poskytující operace související s hledáním, přistupem k, či výkonem funkcí na datech či souvisejících zdrojích.",
+      "en": "Data structure for Data service. A collection of operations that provides access to one or more datasets or data processing functions."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

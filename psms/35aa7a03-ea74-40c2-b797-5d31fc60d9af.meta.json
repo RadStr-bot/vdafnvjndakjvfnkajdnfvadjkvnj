@@ -1,0 +1,21 @@
+{
+  "iri": "edaeb96d-b03f-46fe-ba4e-b7065361fd5d",
+  "projectIri": "35aa7a03-ea74-40c2-b797-5d31fc60d9af",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Resource to Agent Relationship",
+      "en": "Resource to Agent Relationship"
+    },
+    "description": {
+      "cs": "Datová struktura pro Resource to Agent Relationship. An association class for attaching additional information to a relationship between Dataset and Agent.",
+      "en": "Data structure for Resource to Agent Relationship. An association class for attaching additional information to a relationship between Dataset and Agent."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

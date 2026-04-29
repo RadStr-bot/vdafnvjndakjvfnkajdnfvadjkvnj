@@ -1,0 +1,21 @@
+{
+  "iri": "c92046f6-f408-4d39-8fe8-c83ecffb56cd",
+  "projectIri": "dec258d6-0f52-4dc0-805a-5da8f06c23ce",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "File",
+      "en": "File"
+    },
+    "description": {
+      "cs": "Datová struktura pro File. Downloadable file in given format.",
+      "en": "Data structure for File. Downloadable file in given format."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

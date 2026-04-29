@@ -1,0 +1,21 @@
+{
+  "iri": "faa381aa-72a5-4318-a36c-dceb209db7ea",
+  "projectIri": "1ec39026-4468-44c4-b51d-f91b58c38c48",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Katalog",
+      "en": "Repository"
+    },
+    "description": {
+      "cs": "Datová struktura pro Katalog. Řízená kolekce metadat o datových sadách a datových službách",
+      "en": "Data structure for Repository. A curated collection of metadata about resources."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

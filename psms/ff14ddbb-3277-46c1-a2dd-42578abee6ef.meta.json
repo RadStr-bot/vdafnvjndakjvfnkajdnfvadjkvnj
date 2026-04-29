@@ -1,0 +1,21 @@
+{
+  "iri": "7c4a1f67-5415-4094-b187-0cc87f9a245a",
+  "projectIri": "ff14ddbb-3277-46c1-a2dd-42578abee6ef",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Contact details",
+      "en": "Contact details"
+    },
+    "description": {
+      "cs": "Datová struktura pro Contact details. Contact details such as telephone, e-mail address etc.",
+      "en": "Data structure for Contact details. Contact details such as telephone, e-mail address etc."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

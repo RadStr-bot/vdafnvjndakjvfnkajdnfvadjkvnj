@@ -1,0 +1,21 @@
+{
+  "iri": "6f97608f-3118-4975-a7e3-046f8fc0c04f",
+  "projectIri": "e8e7864e-f8c0-4a06-ac5e-6cfa3fc365a8",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Agent",
+      "en": "Agent"
+    },
+    "description": {
+      "cs": "Datová struktura pro Agent. Any entity carrying out actions with respect to the entities Catalogue and the Catalogued Resources.",
+      "en": "Data structure for Agent. Any entity carrying out actions with respect to the entities Catalogue and the Catalogued Resources."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

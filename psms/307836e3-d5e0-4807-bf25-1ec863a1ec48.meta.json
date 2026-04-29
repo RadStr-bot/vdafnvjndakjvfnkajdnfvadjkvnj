@@ -1,0 +1,21 @@
+{
+  "iri": "9d334437-883a-4d6b-a31e-64504dd8f60c",
+  "projectIri": "307836e3-d5e0-4807-bf25-1ec863a1ec48",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Validation result",
+      "en": "Validation result"
+    },
+    "description": {
+      "cs": "Datová struktura pro Validation result. Class describing the result of validation testing. It may include validation of metadata, data and/or web services accessing the data.",
+      "en": "Data structure for Validation result. Class describing the result of validation testing. It may include validation of metadata, data and/or web services accessing the data."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

@@ -1,0 +1,19 @@
+{
+  "iri": "d54a372a-b13d-479f-b8d8-2ce4c9a06b25",
+  "projectIri": "4cdaabd1-1e78-4085-8c8d-9f39fbcbcfa7",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Czech Core Metadata Model"
+    },
+    "description": {
+      "en": "Application profile of Czech Core Metadata Model."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

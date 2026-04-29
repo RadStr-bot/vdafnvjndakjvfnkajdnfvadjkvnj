@@ -1,0 +1,16 @@
+{
+  "iri": "u35q6",
+  "projectIri": "9d57be02-e72b-4569-98fe-1b43685194d2",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Core Location Vocabulary 2.1.0"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

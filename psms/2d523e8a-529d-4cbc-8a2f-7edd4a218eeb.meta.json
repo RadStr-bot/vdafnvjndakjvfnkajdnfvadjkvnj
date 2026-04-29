@@ -1,0 +1,21 @@
+{
+  "iri": "fe716aa9-f14d-44d6-bcf2-f0a1065db9db",
+  "projectIri": "2d523e8a-529d-4cbc-8a2f-7edd4a218eeb",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Geometry",
+      "en": "Geometry"
+    },
+    "description": {
+      "cs": "Datová struktura pro Geometry. The Geometry class provides the means to identify a location as a point, line, polygon, etc. expressed using coordinates in some coordinate reference system.",
+      "en": "Data structure for Geometry. The Geometry class provides the means to identify a location as a point, line, polygon, etc. expressed using coordinates in some coordinate reference system."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

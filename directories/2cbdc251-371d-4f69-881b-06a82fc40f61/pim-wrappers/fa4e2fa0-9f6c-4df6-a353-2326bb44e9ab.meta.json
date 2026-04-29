@@ -1,0 +1,17 @@
+{
+  "iri": "d54a372a-b13d-479f-b8d8-2ce4c9a06b25/ba5af4f1-ab6a-427a-8c6f-c74256a51bad/b4fc49a4-fe7b-4c2d-8eaa-23973515e7ae",
+  "projectIri": "fa4e2fa0-9f6c-4df6-a353-2326bb44e9ab",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://michalmed.github.io/DataCite/en/model.owl.ttl",
+    "label": {
+      "en": "model"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

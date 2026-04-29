@@ -1,0 +1,21 @@
+{
+  "iri": "2ce9fee1-c7e5-4eed-9007-ed1ad3b42fa6",
+  "projectIri": "e6a76f2a-05e8-4cd7-a3d3-36d58c68e6f8",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Location",
+      "en": "Location"
+    },
+    "description": {
+      "cs": "Datová struktura pro Location. Spatial region, named place or geometry representation of a place related to the dataset. ",
+      "en": "Data structure for Location. Spatial region, named place or geometry representation of a place related to the dataset. "
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

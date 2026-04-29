@@ -1,0 +1,21 @@
+{
+  "iri": "e4bb0f83-fd28-4b0b-8f74-6160a258796f",
+  "projectIri": "874e7d41-b40e-4e2d-9a70-f666f381d2db",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Identifier",
+      "en": "Identifier"
+    },
+    "description": {
+      "cs": "Datová struktura pro Identifier. This is based on the UN/CEFACT Identifier class.",
+      "en": "Data structure for Identifier. This is based on the UN/CEFACT Identifier class."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

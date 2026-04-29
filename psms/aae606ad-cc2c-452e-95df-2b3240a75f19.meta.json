@@ -1,0 +1,21 @@
+{
+  "iri": "1b7a3259-4b7d-4b29-8617-80c185f6ca28",
+  "projectIri": "aae606ad-cc2c-452e-95df-2b3240a75f19",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Terms of use",
+      "en": "Terms of use"
+    },
+    "description": {
+      "cs": "Datová struktura pro Terms of use. Terms of use defines overall conditions and rights regarding access and usage  of dataset. ",
+      "en": "Data structure for Terms of use. Terms of use defines overall conditions and rights regarding access and usage  of dataset. "
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

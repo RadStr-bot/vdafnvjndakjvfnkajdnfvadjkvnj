@@ -1,0 +1,21 @@
+{
+  "iri": "2fea9b2a-6741-4b89-9438-99181dc0c6f9",
+  "projectIri": "f6ab6af5-62d2-48f1-8b07-8d75610d6e5c",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "License Document",
+      "cs": "License Document"
+    },
+    "description": {
+      "en": "Data structure for License Document. A legal document giving official permission to do something with a resource.",
+      "cs": "Datová struktura pro License Document. A legal document giving official permission to do something with a resource."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

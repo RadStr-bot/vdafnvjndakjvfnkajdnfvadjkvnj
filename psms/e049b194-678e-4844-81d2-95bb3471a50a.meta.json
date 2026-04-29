@@ -1,0 +1,21 @@
+{
+  "iri": "4fd91afc-e490-4b08-bbdf-4c1442cb70eb",
+  "projectIri": "e049b194-678e-4844-81d2-95bb3471a50a",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Resource agent role type",
+      "en": "Resource agent role type"
+    },
+    "description": {
+      "cs": "Datová struktura pro Resource agent role type. An idea or notion; a unit of thought.",
+      "en": "Data structure for Resource agent role type. An idea or notion; a unit of thought."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

@@ -1,0 +1,21 @@
+{
+  "iri": "c6aa0a4b-e116-4247-9c26-bb59ad90cb83",
+  "projectIri": "bc1fc7e7-dca3-4e6b-80de-fe2de1c2af8f",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Application profile",
+      "en": "Application profile"
+    },
+    "description": {
+      "cs": "Datová struktura pro Application profile. A standard or other specification to which a metadata record conforms.",
+      "en": "Data structure for Application profile. A standard or other specification to which a metadata record conforms."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

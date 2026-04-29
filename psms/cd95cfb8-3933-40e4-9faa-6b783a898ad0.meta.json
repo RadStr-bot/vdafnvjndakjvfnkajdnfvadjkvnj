@@ -1,0 +1,21 @@
+{
+  "iri": "705d6938-ccbf-437c-896a-25a16bdccb58",
+  "projectIri": "cd95cfb8-3933-40e4-9faa-6b783a898ad0",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Time interval",
+      "cs": "Time interval"
+    },
+    "description": {
+      "en": "Data structure for Time interval. A temporal entity with an extent or duration",
+      "cs": "Datová struktura pro Time interval. A temporal entity with an extent or duration"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

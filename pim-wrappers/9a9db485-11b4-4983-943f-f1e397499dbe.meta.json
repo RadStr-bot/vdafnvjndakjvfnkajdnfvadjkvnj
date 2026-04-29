@@ -1,0 +1,16 @@
+{
+  "iri": "ug1sk",
+  "projectIri": "9a9db485-11b4-4983-943f-f1e397499dbe",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "ADMS - Asset Description Metadata Schema"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

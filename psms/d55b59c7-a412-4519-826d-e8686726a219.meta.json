@@ -1,0 +1,21 @@
+{
+  "iri": "491d729a-effa-4cad-a735-99e17face3c8",
+  "projectIri": "d55b59c7-a412-4519-826d-e8686726a219",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Alternate title type",
+      "cs": "Alternate title type"
+    },
+    "description": {
+      "en": "Data structure for Alternate title type. Type of alternate title.",
+      "cs": "Datová struktura pro Alternate title type. Type of alternate title."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
